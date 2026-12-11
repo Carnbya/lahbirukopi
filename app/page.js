@@ -38,7 +38,7 @@ export default async function Home() {
           <p className="tagline">
             Fresh kopi and bread, setiap hari 09.30–22.00. Ruang kecil untuk jeda dari rutinitas.
           </p>
-          <p className="badge">Live music every Saturday, mulai 20.00</p>
+          <p className="badge">Live music every Saturday, mulai 19.00</p>
         </div>
         <Cup className="cup" />
       </header>
